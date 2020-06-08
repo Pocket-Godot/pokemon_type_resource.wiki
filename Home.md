@@ -1,1 +1,1 @@
-Welcome to the pokemon_type_resource wiki!
+In the scene, you can mix-and-match one type against up to two of another. The impact effect scales according to the overall effectiveness.
