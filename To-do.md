@@ -1,2 +1,2 @@
-* Convert all export hints from Resource to ElementalTypes.
-    * Awaiting approval for Pull Request ["Enable script class resource exports."](https://github.com/godotengine/godot/pull/32018) to be merged.
+- [ ] Convert all export hints from Resource to ElementalTypes.
+    - [ ] Awaiting approval for Pull Request ["Enable script class resource exports."](https://github.com/godotengine/godot/pull/32018) to be merged.
